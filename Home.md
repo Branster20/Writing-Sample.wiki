@@ -1,8 +1,8 @@
-# Heading 1
+# GitHub Tips
 
-How to create a table in GitHub Wiki:
+## How to create a table in GitHub Wiki:
 
-**Syntax:** 
+### **Syntax:** 
 (a space between each row is inserted to allow the syntax to display)
 
 |col1|col2 |col3 |
@@ -11,7 +11,7 @@ How to create a table in GitHub Wiki:
 
 |col1 text|col2text|col3text|
 
-**Preview:**
+### **Preview:**
 
 With the spacing between rows removed:
 
@@ -19,7 +19,7 @@ With the spacing between rows removed:
 ---|---|---
 |col1 text|col2text|col3text|
 
-``**Sample:**``
+### **Sample:**
 
 |Information type |Description|
 ---|---
