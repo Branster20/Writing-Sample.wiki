@@ -1,12 +1,12 @@
 #Table of Contents
 1. [Introduction](#introduction)
 2. [Creating Columns](#how-to-create-a-table-in-github-wiki)
-3. [Adding Images] (#add-an-image)
-4. [Add a Mail Link] (#add-a-mail-link)
+3. [Adding Images](#add-an-image)
+4. [Add a Mail Link](#add-a-mail-link)
 # GitHub Tips
 
 ## Introduction:
-
+In this document, the Edit mode is set to "Markdown." For my first page, I outlined some basic how-to's, which I also  
 
 ## How to create a table in GitHub Wiki:
 
