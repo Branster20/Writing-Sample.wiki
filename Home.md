@@ -29,5 +29,9 @@ With the spacing between rows removed:
 
 Tip: Imbed html code within markdown to add flare.
 
-## Heading 2
+## Add an image
+### **Everyone likes cats, right?!**
+
+
+
 ### Heading 3
