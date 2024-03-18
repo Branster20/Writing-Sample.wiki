@@ -1,4 +1,11 @@
+#Table of Contents
+1. [GitHub Tips](#introduction)
+2. [Creating Columns](#how-to-create-a-table-in-github-wiki)
+3. [Adding an image] (#add-an-image)
 # GitHub Tips
+
+## Introduction:
+
 
 ## How to create a table in GitHub Wiki:
 
