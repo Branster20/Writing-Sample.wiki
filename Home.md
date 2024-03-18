@@ -1,1 +1,33 @@
-Welcome to the Writing-Sample wiki!
+# Heading 1
+
+How to create a table in GitHub Wiki:
+
+**Syntax:** 
+(a space between each row is inserted to allow the syntax to display)
+
+|col1|col2 |col3 |
+
+---|---|---
+
+|col1 text|col2text|col3text|
+
+**Preview:**
+
+With the spacing between rows removed:
+
+|col1|col2 |col3 |
+---|---|---
+|col1 text|col2text|col3text|
+
+``**Sample:**``
+
+|Information type |Description|
+---|---
+|Concept|Use it to provide conceptual information, answering the question "What is this?"|
+|Task|Use it to provide instructional information, answering the question "How to do this?"|
+|Reference|Use it to provide additional information, such as a table with reference values, or additional information.|
+
+Tip: Imbed html code within markdown to add flare.
+
+## Heading 2
+### Heading 3
