@@ -32,6 +32,6 @@ Tip: Imbed html code within markdown to add flare.
 ## Add an image
 ### **Everyone likes cats, right?!**
 
-![Cute cat!](IMG_20230809_171036_909.jpg)
+![Cute cat](IMG_20230809_171036_909.jpg)
 
 ### Heading 3
