@@ -32,6 +32,7 @@ Tip: Imbed html code within markdown to add flare.
 ## Add an image
 ### **Everyone likes cats, right?!**
 
-![Cute cat!](https://github.com/branster20/writing-sample/blob/IMG_20230809_171036_909.jpg)
+![Cute cat!](IMG_20230809_171036_909.jpg)
 
-### Heading 3
+## Add a Mail Link
+[branster20](mailto:furrball20@aol.com)
