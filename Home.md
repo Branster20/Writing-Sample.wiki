@@ -41,6 +41,5 @@ Tip: Imbed html code within markdown to add flare.
 ### **Everyone likes cats, right?!**
 
 ![Cute cat!](IMG_20230809_171036_909.jpg)
-
 ## Add a Mail Link
 [branster20](mailto:furrball20@aol.com)
